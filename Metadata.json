@@ -1,0 +1,13 @@
+{
+  "name": "Divine Beast #01 - Amethyst Phoenix",
+  "description": "An Epic Cosmic Phoenix reborn in eternal flames of the Celestial Palace.",
+  "image": "ipfs://QmExampleCID/01.png",
+  "attributes": [
+    { "trait_type": "Background", "value": "Celestial Palace" },
+    { "trait_type": "Beast Type", "value": "Phoenix" },
+    { "trait_type": "Element", "value": "Cosmic" },
+    { "trait_type": "Aura", "value": "Halo" },
+    { "trait_type": "Color", "value": "Amethyst" },
+    { "trait_type": "Rarity", "value": "Epic" }
+  ]
+}
